@@ -1,0 +1,38 @@
+:root
+{
+    --blue: #1E90FF;
+    --white: #FFFFFF;
+    --pink: #FF69B4;
+    --green: #32CD32;
+}
+.item-a
+{
+    grid-area: header;
+    background-color: var(--blue);
+}
+.item-b
+{
+     grid-area: main;
+     background-color: var(--pink);
+}
+.item-c
+{
+    grid-area: sidebar;
+    background-color: var(--white);
+}
+.item-d
+{
+    grid-area: footer;
+    background-color: var(--green);
+}
+
+.container
+{
+    display: grid;
+    grid-template-areas:
+        "header header header header"
+        "main main .sidebar"
+        "footer footer footer footer";
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: auto;
+}

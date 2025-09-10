@@ -1,0 +1,34 @@
+:root
+{
+    --blue: #1E90FF;
+    --white: #FFFFFF;
+    --pink: #FF69B4;
+    --green: #32CD32;
+}
+.my-element
+{
+    height: 100px;
+    background-color: var(--pink);
+    color: var(--white);
+}
+.my-element-animate
+{
+    height: 50px;
+    width: 30%;
+    background-color: var(--blue);
+    animation: slideIn 3s ease-in-out;
+}
+
+@keyframes slideIn
+{
+    from
+    {
+        trabnsform: translateX(-100%);
+        opacity: 0;
+    }
+    to 
+    {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
